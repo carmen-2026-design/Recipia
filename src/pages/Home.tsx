@@ -5,6 +5,9 @@ import RecipesPage from "./RecipesPage";
 
 import type { IRecipeFilters } from "../services/apiService";
 
+import backgroundImage from "../assets/images/background_recipes.jpeg";
+import styles from "./Home.module.css";
+
 function Home() {
 
     // Obtener los parámetros de búsqueda de la URL
@@ -33,16 +36,17 @@ function Home() {
     };
 
     return (
-        <main>
+        <main
+            className={styles.home}
+            style={{ backgroundImage: `url(${backgroundImage})` }}
+        >
 
             <FiltersPage
                 filters={filters}
                 onFiltersChange={handleFiltersChange}
             />
 
-            <RecipesPage
-                filters={filters}
-            />
+            <RecipesPage filters={filters} />
 
         </main>
     );

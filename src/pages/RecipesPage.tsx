@@ -66,7 +66,7 @@ function RecipesPage({ filters }: RecipesPageProps) {
     }
 
     return (
-        <section className={styles.recipesList}>
+        <section className={styles.recipes_list}>
             {recipes.map(recipe => (
                 <RecipeCard
                     key={recipe._id}
