@@ -4,9 +4,23 @@ import type { IData } from "../../services/apiService";
 import defaultImage from "../../assets/images/recipe_default.webp"
 import styles from "./RecipeCard.module.css"
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+
+import { faClock, faFireBurner, faSignal, faUsers } from "@fortawesome/free-solid-svg-icons";
+
 interface RecipeCardProps {
     recipe: IData;
 }
+
+const getDifficultyLabel = (difficulty: string) => {
+    const difficulties: Record<string, string> = {
+        easy: "Fácil",
+        medium: "Media",
+        hard: "Difícil"
+    };
+
+    return difficulties[difficulty.toLowerCase()] || difficulty;
+};
 
 function RecipeCard({ recipe }: RecipeCardProps) {
 
@@ -38,22 +52,22 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                 <div className={styles.recipe__details}>
 
                     <div className={styles.recipe__detail}>
-                        <span>⏱️</span>
+                        <FontAwesomeIcon icon={faClock} />
                         <span>{recipe.preparationTime} min</span>
                     </div>
 
                     <div className={styles.recipe__detail}>
-                        <span>🍳</span>
+                        <FontAwesomeIcon icon={faFireBurner} />
                         <span>{recipe.cookingTime} min</span>
                     </div>
 
                     <div className={styles.recipe__detail}>
-                        <span>📊</span>
-                        <span>{recipe.difficulty}</span>
+                        <FontAwesomeIcon icon={faSignal} />
+                        <span>{getDifficultyLabel(recipe.difficulty)}</span>
                     </div>
 
                     <div className={styles.recipe__detail}>
-                        <span>👥</span>
+                        <FontAwesomeIcon icon={faUsers} />
                         <span>{recipe.servings}</span>
                     </div>
 
