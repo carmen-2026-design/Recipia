@@ -1,12 +1,11 @@
 import type { IData } from "../../services/apiService";
-
 // Imagen genérica provisional
 import defaultImage from "../../assets/images/recipe_default.webp"
 import styles from "./RecipeCard.module.css"
-
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-
 import { faClock, faFireBurner, faSignal, faUsers } from "@fortawesome/free-solid-svg-icons";
+import FavoriteButton from "../favorites/FavoriteButton";
+// import ErrorMessage from "../messages/ErrorMessage/ErrorMessage";
 
 interface RecipeCardProps {
     recipe: IData;
@@ -37,6 +36,10 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                     alt={recipe.name}
                     onError={handleImageError}
                 />
+
+                <div className={styles.recipe__favorite}>
+                    <FavoriteButton recipe={recipe} />
+                </div>
             </div>
 
             <div className={styles.recipe__content}>

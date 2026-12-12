@@ -1,0 +1,31 @@
+.favorite__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+    padding: 1px;
+
+    background-color: rgba(255, 252, 245, 0.95);
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.favorite__button:hover {
+    transform: scale(1.1);
+}
+
+.favorite__icon {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.favorite__button_active {
+    background-color: #FCE8E5;
+}
+
