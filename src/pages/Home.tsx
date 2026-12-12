@@ -1,0 +1,51 @@
+import { useSearchParams } from "react-router";
+
+import FiltersPage from "./FiltersPage";
+import RecipesPage from "./RecipesPage";
+
+import type { IRecipeFilters } from "../services/apiService";
+
+function Home() {
+
+    // Obtener los parámetros de búsqueda de la URL
+    const [searchParams, setSearchParams] = useSearchParams();
+
+    // Construir los filtros actuales
+    const filters: IRecipeFilters = {
+        name: searchParams.get("name") || "",
+        category: searchParams.get("category") || ""
+    };
+
+    // Actualizar los filtros
+    const handleFiltersChange = (newFilters: IRecipeFilters) => {
+
+        const params = new URLSearchParams();
+
+        if (newFilters.name.trim()) {
+            params.set("name", newFilters.name.trim());
+        }
+
+        if (newFilters.category) {
+            params.set("category", newFilters.category);
+        }
+
+        setSearchParams(params);
+    };
+
+    return (
+        <main>
+
+            <FiltersPage
+                filters={filters}
+                onFiltersChange={handleFiltersChange}
+            />
+
+            <RecipesPage
+                filters={filters}
+            />
+
+        </main>
+    );
+}
+
+export default Home;
