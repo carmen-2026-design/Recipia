@@ -2,6 +2,7 @@ import type { IData } from "../../services/apiService";
 
 // Imagen genérica provisional
 import defaultImage from "../../assets/images/recipe_default.webp"
+import styles from "./RecipeCard.module.css"
 
 interface RecipeCardProps {
     recipe: IData;
@@ -14,9 +15,9 @@ function RecipeCard({ recipe }: RecipeCardProps) {
     };
 
     return (
-        <article className="recipe-card">
+        <article className={styles.recipe}>
 
-            <div className="recipe-card__image">
+            <div className={styles.recipe__image}>
                 <img
                     src={recipe.image || defaultImage}
                     alt={recipe.name}
@@ -24,44 +25,43 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                 />
             </div>
 
-            <div className="recipe-card__content">
+            <div className={styles.recipe__content}>
 
-                <h2 className="recipe-card__title">
+                <h2 className={styles.recipe__title}>
                     {recipe.name}
                 </h2>
 
-                <p className="recipe-card__description">
+                <p className={styles.recipe__description}>
                     {recipe.description}
                 </p>
 
-                <div className="recipe-card__details">
+                <div className={styles.recipe__details}>
 
-                    <div className="recipe-card__detail">
-                        <span>Preparación</span>
-                        <strong>{recipe.preparationTime} min</strong>
+                    <div className={styles.recipe__detail}>
+                        <span>⏱️</span>
+                        <span>{recipe.preparationTime} min</span>
                     </div>
 
-                    <div className="recipe-card__detail">
-                        <span>Cocción</span>
-                        <strong>{recipe.cookingTime} min</strong>
+                    <div className={styles.recipe__detail}>
+                        <span>🍳</span>
+                        <span>{recipe.cookingTime} min</span>
                     </div>
 
-                    <div className="recipe-card__detail">
-                        <span>Dificultad</span>
-                        <strong>{recipe.difficulty}</strong>
+                    <div className={styles.recipe__detail}>
+                        <span>📊</span>
+                        <span>{recipe.difficulty}</span>
                     </div>
 
-                    <div className="recipe-card__detail">
-                        <span>Raciones</span>
-                        <strong>{recipe.servings}</strong>
+                    <div className={styles.recipe__detail}>
+                        <span>👥</span>
+                        <span>{recipe.servings}</span>
                     </div>
 
                 </div>
 
-                <span className="recipe-card__category">
+                <span className={styles.recipe__category}>
                     {recipe.category?.name}
                 </span>
-
             </div>
 
         </article>
