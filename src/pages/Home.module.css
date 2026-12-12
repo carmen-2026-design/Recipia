@@ -9,3 +9,16 @@
 }
 
 
+@media (max-width: 768px) {
+    .home {
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+        padding: 15px;
+    }
+
+    .home__content {
+        width: 100%;
+        margin: 0 auto;
+    }
+}

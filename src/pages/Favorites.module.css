@@ -1,0 +1,30 @@
+.favorites_gap {
+    max-width: 1400px;
+    min-height: calc(100vh - 70px);
+    margin: 0 auto;
+    padding: 30px 25px;
+
+    background-image: url("../assets/images/background_recipes.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.favorites__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 400px));
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    background: transparent;
+    margin-top: 25px;
+}
+
+
+
+@media (max-width: 768px) {
+    .favorites_gap {
+        padding: 0 15px;
+    }
+}
