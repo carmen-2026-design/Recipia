@@ -1,54 +1,93 @@
+/* Estilos generales de los controles */
 input,
 select,
 button {
-    border-radius: 8px;
+    border-radius: var(--border-radius-sm);
     padding: 8px 12px;
     box-sizing: border-box;
+    font-family: var(--font-family);
+    font-size: var(--font-size-label);
 }
 
+/* Contenedor de filtros */
 .recipes__filters {
     display: flex;
     align-items: center;
     gap: 15px;
-    /* flex-wrap: nowrap; */
 
     width: 100%;
     padding: 15px;
     margin-bottom: 20px;
 
-    border: 1px solid #ddd;
-    border-radius: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-md);
     box-sizing: border-box;
 
-    background-color: rgba(255, 252, 245, 0.80);
+    background-color: var(--color-card);
+    box-shadow: var(--shadow-card);
+
+    flex-wrap: wrap;
 }
 
+/* Buscador */
 .recipes__filters input {
     flex: 2;
     min-width: 250px;
+
+    background-color: var(--color-input);
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    font-weight: var(--font-weight-normal);
 }
 
+/* Selector de categoría */
 .recipes__filters select {
     flex: 1;
     min-width: 200px;
+
+    background-color: var(--color-input);
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    font-weight: var(--font-weight-medium);
 }
 
+/* Botón limpiar filtros */
 .recipes__filters button {
     white-space: nowrap;
+
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    color: var(--color-text-light);
+    font-weight: var(--font-weight-medium);
+
+    transition: background-color 0.2s ease;
 }
 
+.recipes__filters button:hover {
+    background-color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+}
+
+/* Foco de los controles */
+.recipes__filters input:focus,
+.recipes__filters select:focus {
+    outline: none;
+    border-color: var(--color-border-focus);
+    box-shadow: var(--shadow-focus);
+}
+
+/* Diseño para móviles */
 @media (max-width: 768px) {
+
     .recipes__filters {
-        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: stretch;
     }
 
     .recipes__filters input,
-    .recipes__filters select {
-        flex: 1 1 100%;
-        min-width: 0;
-    }
-
+    .recipes__filters select,
     .recipes__filters button {
         width: 100%;
+        min-width: 0;
     }
 }

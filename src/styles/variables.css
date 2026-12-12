@@ -1,43 +1,81 @@
 :root {
-    /* COLORES PRINCIPALES */
-    --color-primary: #FF2525;           /* Color principal y color borde de botón o tarjeta seleccionada */
-    --color-primary-hover: #FF4545;     /* Rojo al pasar el ratón */
 
-    /* COLORES DE FONDO */
-    --color-background: #141416;      /* Fondo general de la web */
-    --color-header: #1B1B1F;         /* Fondo de la cabecera */
-    --color-card: #252529;          /* Fondo de las tarjetas de las radios */
-    --color-input: #202024;         /* Fondo del buscador y filtros */
+    /* -------------------------------------------
+       COLORES PRINCIPALES
+    ------------------------------------------- */
 
-    /* COLORES DE TEXTO */
-    --color-text: #FFFFFF;              /* Títulos, nombres y texto principal */
-    --color-text-secondary: #B9B9B9;    /* Países, urls, etc - texto secundario */
-    --color-text-muted: #808080;         /* Texto de menor importancia */
-
-    /* COLORES DE ESTADO */
-    --color-success: #22C55E;           /* Mensajes exitosos */
-    --color-error: #FF2525;             /* Mensajes de error */
-    --color-filter-selected: #45191C;     /* Fondo de la categoría con filtro aplicado */
-    --color-filter-indicator: #FF6868;    /* Indicador de filtro seleccionado */
-
-    /* BORDES */            
-    --color-border: #B9B9B9;            /* Borde blanquecino de los botones, tarjetas y buscador */
-    --border-radius-sm: 8px;              /* Esquinas ligeramente redondeadas */
-    --border-radius-md: 12px;             /* Imágenes de las emisoras */
-    --border-radius-lg: 20px;             /* Tarjetas y contenedores */
-    --border-radius-pill: 50px;           /* Buscador, filtros y botones */
-
-    /* TIPOGRAFÍA */
-    --font-family: 'Roboto', Arial, sans-serif;
-    /* clamp establece un tamaño mínimo, un tamaño adaptable y un tamaño máximo */
-    --font-size-xs: clamp(12px, 0.8vw, 14px);
-    --font-size-sm: clamp(14px, 0.9vw, 16px);
-    --font-size-base: clamp(16px, 1vw, 18px);
-    --font-size-lg: clamp(20px, 1.3vw, 24px);
-    --font-size-xl: clamp(24px, 1.6vw, 28px);
+    --color-primary: #687C4E;
+    --color-primary-hover: #52643D;
+    --color-secondary: #C97850;
 
 
-    /* SOMBRAS Y EFECTOS NEÓN */
-    --shadow-neon: 0 0 12px rgba(255, 37, 37, 0.5);         /* Resplandor rojo de botones y filtros seleccionados */
-    --shadow-white: 0 0 8px rgba(255, 255, 255, 0.3);       /* Resplandor blanco */
+    /* -------------------------------------------
+       COLORES DE FONDO
+    ------------------------------------------- */
+
+    --color-background: #F7F4ED;
+    --color-card: #FFFCF5;
+    --color-input: #FFFFFF;
+    --color-header: #687C4E;
+
+
+    /* -------------------------------------------
+       COLORES DE TEXTO
+    ------------------------------------------- */
+
+    --color-text: #34332D;
+    --color-text-secondary: #77736A;
+    --color-text-muted: #A9A59C;
+    --color-text-light: #FFFFFF;
+
+
+    /* -------------------------------------------
+       COLORES DE ESTADO
+    ------------------------------------------- */
+
+    --color-success: #4F875B;
+    --color-error: #C94C4C;
+    --color-warning: #D99A42;
+
+
+    /* -------------------------------------------
+       BORDES
+    ------------------------------------------- */
+
+    --color-border: #E5DFD2;
+    --color-border-focus: #687C4E;
+
+    --border-radius-sm: 8px;
+    --border-radius-md: 12px;
+    --border-radius-lg: 20px;
+    --border-radius-pill: 50px;
+
+
+    /* -------------------------------------------
+       TIPOGRAFÍA
+    ------------------------------------------- */
+
+    --font-family: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
+
+    /* Tamaños */
+    --font-size-name: 1.15rem;
+    --font-size-label: 0.85rem;
+    --font-size-description: 0.9rem;
+    --font-size-detail: 0.85rem;
+
+    /* Pesos */
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+
+    /* -------------------------------------------
+       SOMBRAS Y EFECTOS
+    ------------------------------------------- */
+
+    --shadow-card: 0 3px 12px rgba(52, 51, 45, 0.08);
+    --shadow-hover: 0 6px 18px rgba(52, 51, 45, 0.14);
+    --shadow-focus: 0 0 0 3px rgba(104, 124, 78, 0.20);
+
 }
