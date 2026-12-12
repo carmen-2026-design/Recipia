@@ -1,0 +1,54 @@
+input,
+select,
+button {
+    border-radius: 8px;
+    padding: 8px 12px;
+    box-sizing: border-box;
+}
+
+.recipes__filters {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* flex-wrap: nowrap; */
+
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-sizing: border-box;
+
+    background-color: rgba(255, 252, 245, 0.80);
+}
+
+.recipes__filters input {
+    flex: 2;
+    min-width: 250px;
+}
+
+.recipes__filters select {
+    flex: 1;
+    min-width: 200px;
+}
+
+.recipes__filters button {
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .recipes__filters {
+        flex-wrap: wrap;
+    }
+
+    .recipes__filters input,
+    .recipes__filters select {
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+
+    .recipes__filters button {
+        width: 100%;
+    }
+}

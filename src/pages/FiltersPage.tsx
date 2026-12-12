@@ -1,5 +1,7 @@
 import type { IRecipeFilters } from "../services/apiService";
 
+import styles from "./FiltersPage.module.css";
+
 interface FiltersPageProps {
     filters: IRecipeFilters;
     onFiltersChange: (filters: IRecipeFilters) => void;
@@ -29,7 +31,7 @@ function FiltersPage({ filters, onFiltersChange }: FiltersPageProps) {
     };
 
     return (
-        <form className="recipes__filters" onSubmit={(event) => event.preventDefault()}>
+        <form className={styles.recipes__filters} onSubmit={(event) => event.preventDefault()}>
 
             <input
                 type="text"

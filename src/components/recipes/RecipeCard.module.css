@@ -7,7 +7,8 @@
     height: 100%;
     box-sizing: border-box;
 
-    background-color: rgba(255, 255, 255, 0.70);
+    background-color: rgba(255, 252, 245, 0.85);
+    backdrop-filter: blur(4px);
 }
 
 .recipe__image {
@@ -50,7 +51,13 @@
     align-items: center;
     gap: 5px;
     font-size: 0.85rem;
+    color: #625e56;
     white-space: nowrap;
+}
+
+.recipe__detail i {
+    font-size: 0.9rem;
+    color: #9b8064;
 }
 
 .recipe__category {

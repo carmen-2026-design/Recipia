@@ -40,14 +40,16 @@ function Home() {
             className={styles.home}
             style={{ backgroundImage: `url(${backgroundImage})` }}
         >
+            <div className={styles.home__content}>
 
-            <FiltersPage
-                filters={filters}
-                onFiltersChange={handleFiltersChange}
-            />
+                <FiltersPage
+                    filters={filters}
+                    onFiltersChange={handleFiltersChange}
+                />
 
-            <RecipesPage filters={filters} />
+                <RecipesPage filters={filters} />
 
+            </div>
         </main>
     );
 }
