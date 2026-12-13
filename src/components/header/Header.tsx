@@ -1,6 +1,7 @@
 import { NavLink } from "react-router";
 
 import styles from "./Header.module.css";
+import recipia_icon from "../../assets/images/recipia.webp";
 
 function Header() {
 
@@ -10,7 +11,9 @@ function Header() {
             <div className={styles.header__content}>
 
                 <NavLink to="/" className={styles.header__logo}>
-                    Recipia
+                    <img src={recipia_icon} alt="Logo de Recipia" className={styles.header__logoImage} />
+
+                    <span>Recipia</span>
                 </NavLink>
 
                 <nav className={styles.header__nav}>
