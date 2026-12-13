@@ -1,7 +1,7 @@
 import type { IData } from "../../services/apiService";
 import type { SyntheticEvent } from "react";
 
-import defaultImage from "../../assets/images/recipe_default.webp";
+import defaultImage from "../../assets/images/recipe-default.avif";
 import FavoriteButton from "../favorites/FavoriteButton";
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -26,6 +26,23 @@ const getDifficultyLabel = (difficulty: string) => {
     };
 
     return difficulties[difficulty.toLowerCase()] || difficulty;
+};
+
+const getUnitLabel = (unit: string, quantity: number) => {
+    const units: Record<string, { singular: string; plural: string }> = {
+        tbsp: { singular: "cucharada", plural: "cucharadas" },
+        tsp: { singular: "cucharadita", plural: "cucharaditas" },
+        pinch: { singular: "pizca", plural: "pizcas" },
+        unit: { singular: "unidad", plural: "unidades" }
+    };
+
+    const unitInfo = units[unit.toLowerCase()];
+
+    if (!unitInfo) {
+        return unit;
+    }
+
+    return quantity === 1 ? unitInfo.singular : unitInfo.plural;
 };
 
 function RecipeDetailCard({ recipe }: RecipeDetailCardProps) {
@@ -114,16 +131,21 @@ function RecipeDetailCard({ recipe }: RecipeDetailCardProps) {
                     <ul className={styles.detail__ingredients}>
                         {recipe.ingredients.map((ingredient, index) => (
                             <li key={index}>
-                                <span>
-                                    {ingredient.quantity} {ingredient.unit}{" "}
-                                    {ingredient.name}
-                                </span>
-
-                                {ingredient.optional && (
-                                    <span className={styles.detail__optional}>
-                                        Opcional
+                                <div className={styles.detail__ingredientMain}>
+                                    <span className={styles.detail__ingredientQuantity}>
+                                        {ingredient.quantity}{" "}
+                                        {getUnitLabel(ingredient.unit, ingredient.quantity)}
                                     </span>
-                                )}
+
+                                    <span className={styles.detail__ingredientName}>
+                                        {ingredient.name}
+                                        {ingredient.optional && (
+                                            <span className={styles.detail__optional}>
+                                                (Opcional)
+                                            </span>
+                                        )}
+                                    </span>
+                                </div>
 
                                 {ingredient.observations && (
                                     <p>{ingredient.observations}</p>
