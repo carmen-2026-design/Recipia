@@ -1,0 +1,207 @@
+.detail {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    padding: 25px;
+
+    background-color: var(--color-card);
+    border: 3px solid var(--color-primary);
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 5px 20px rgba(52, 51, 45, 0.16);
+}
+
+/* Cabecera */
+
+.detail__header {
+    display: grid;
+    grid-template-columns: minmax(280px, 40%) 1fr;
+    gap: 30px;
+    align-items: start;
+
+    padding: 25px;
+    margin-bottom: 20px;
+
+    
+    border-radius: var(--border-radius-lg);
+    background-color: var(--color-card);
+    border: none;
+    box-shadow: none;
+}
+
+.detail__image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: var(--border-radius-md);
+}
+
+.detail__info {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.detail__title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.detail__title h1 {
+    font-size: 1.8rem;
+    font-weight: var(--font-weight-bold);
+}
+
+.detail__description {
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+.detail__category {
+    align-self: flex-start;
+    padding: 6px 14px;
+    color: var(--color-text-light);
+    background-color: var(--color-primary);
+    border-radius: var(--border-radius-pill);
+    font-size: var(--font-size-label);
+}
+
+/* Tiempos, dificultad y comensales */
+
+.detail__details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+}
+
+.detail__details div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: var(--font-size-detail);
+    white-space: nowrap;
+}
+
+.detail__details svg {
+    color: var(--color-primary);
+}
+
+.detail__origin {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-detail);
+}
+
+/* Ingredientes y preparación */
+
+.detail__recipeContent {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Secciones */
+
+.detail__section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+}
+
+.detail__section h2 {
+    color: var(--color-primary);
+    font-size: 1.4rem;
+}
+
+/* Ingredientes */
+
+.detail__ingredients {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.detail__ingredients li {
+    padding: 3px 0;
+    background: transparent;
+    line-height: 1.4;
+}
+
+.detail__optional {
+    margin-left: 8px;
+    color: var(--color-secondary);
+    font-size: var(--font-size-label);
+}
+
+.detail__ingredients li p {
+    margin-top: 2px;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-detail);
+}
+
+/* Preparación */
+
+.detail__steps {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 25px;
+    list-style: decimal;
+}
+
+.detail__steps li {
+    padding-left: 8px;
+    line-height: 1.6;
+}
+
+/* Notas */
+
+.detail__notes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detail__notes h2 {
+    color: var(--color-primary);
+    font-size: 1.1rem;
+}
+
+.detail__notes p {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-detail);
+    line-height: 1.6;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 700px) {
+
+    .detail__header {
+        grid-template-columns: 1fr;
+    }
+
+    .detail__image img {
+        height: 250px;
+    }
+
+    .detail__recipeContent {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .detail__title h1 {
+        font-size: 1.4rem;
+    }
+
+    .detail__details {
+        gap: 12px;
+    }
+}

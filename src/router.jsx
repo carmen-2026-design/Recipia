@@ -4,6 +4,7 @@ import Root from "./pages/Root";
 import Home from "./pages/Home";
 import Favorites from "./pages/Favorites";
 import ErrorPage from "./pages/ErrorPage";
+import RecipeDetailPage from "./pages/RecipeDetailPage";
 
 const router = createBrowserRouter([
     {
@@ -18,6 +19,10 @@ const router = createBrowserRouter([
             {
                 path: "favorites",
                 element: <Favorites />
+            },
+            {
+                path: "recipe/:id",
+                element: <RecipeDetailPage />
             }
         ]
     }

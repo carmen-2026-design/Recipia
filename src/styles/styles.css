@@ -25,10 +25,9 @@ html{
 body {
     font-family: var(--font-family);  
     font-weight: var(--font-weight-normal);         
-    /* font-size: var(--font-size-base);           */
-    /* background-color: var(--color-background);  */
     color: var(--color-text);                   
     min-height: 100vh;      /* Altura mínima de toda la pantalla */
+    padding-top: 60px;
 }
 
 /* Elementos de formulario */

@@ -41,6 +41,7 @@ export interface IReview {
 
 export interface IData {
     _id: string;
+    image?: string;
     name: string;
     description: string;
     origin: string;
@@ -66,7 +67,7 @@ export interface IRecipeFilters {
     category?: string;
 }
 
-// Resultado de la petición
+// Resultado de la petición de recetas
 export interface IRecipesResult { 
     data: IData[]; 
     error: Error | null;
@@ -125,8 +126,48 @@ async function fetchRecipes(signal: AbortSignal, filters: IRecipeFilters = {}): 
     }
 }
 
+//Resultado de la petición de una receta concreta
+export interface IRecipeResult {
+    data: IData | null;
+    error: Error | null;
+}
 
+// Devuelve los datos de una receta dado su id
+async function fetchRecipeById(id: string, signal: AbortSignal ): Promise<IRecipeResult> {
+    try {
+        const result = await fetch(`${API_URL}/recipe/${id}`, { signal });
+
+        if (!result.ok) {
+            throw new Error("No se ha podido recuperar la receta");
+        }
+
+        const datos: IData = await result.json();
+
+        return {
+            data: datos,
+            error: null
+        };
+
+    } catch (e) {
+        if (e instanceof Error) {
+            if (e.name !== "AbortError") {
+                consoleError(e);
+            }
+
+            return {
+                data: null,
+                error: e
+            };
+        }
+
+        return {
+            data: null,
+            error: new Error("Error desconocido en la API")
+        };
+    }
+}
 
 export {
-    fetchRecipes
+    fetchRecipes,
+    fetchRecipeById
 }

@@ -112,3 +112,25 @@
     border: 1px solid rgba(104, 124, 78, 0.3);
     border-radius: var(--border-radius-pill);
 }
+
+.recipe__button {
+    display: block;
+    width: 100%;
+    padding: 10px 15px;
+    
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    border: none;
+    border-radius: var(--border-radius-sm);
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-label);
+    font-weight: var(--font-weight-semibold);
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.recipe__button:hover {
+    background-color: var(--color-primary-hover);
+}
