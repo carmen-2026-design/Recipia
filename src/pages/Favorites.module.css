@@ -1,14 +1,18 @@
-.favorites_gap {
-    max-width: 1400px;
-    min-height: calc(100vh - 70px);
-    margin: 0 auto;
-    padding: 30px 10px;
+.favorites {
+    width: 100%;
+    min-height: calc(100vh + 150px);
 
-    background-image: url("../assets/images/background_recipes.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+}
+
+.favorites_gap {
+    max-width: 1400px;
+    min-height: inherit;
+    margin: 0 auto;
+    padding: 30px 10px 150px;
 }
 
 .favorites__grid {
@@ -21,10 +25,27 @@
     margin-top: 25px;
 }
 
+.favorites__title {
+    display: inline-block;
+    margin: 5px 0 5px;
+    padding: 5px 25px;
 
+    background-color: rgba(255, 252, 245, 0.95);
+    border: 2px solid var(--color-primary);
+    border-radius: var(--border-radius-lg);
+
+    box-shadow: 0 4px 12px rgba(52, 51, 45, 0.15);
+}
+
+.favorites__title h1 {
+    color: var(--color-primary);
+    font-size: 1.8rem;
+    font-weight: var(--font-weight-bold);
+    text-align: center;
+}
 
 @media (max-width: 768px) {
     .favorites_gap {
-        padding: 0 15px;
+        padding: 20px 15px 150px;
     }
 }

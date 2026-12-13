@@ -6,6 +6,8 @@ import RecipeDetailCard from "../components/recipes/RecipeDetailCard";
 
 import { fetchRecipeById, type IData } from "../services/apiService";
 
+import backgroundImage from "../assets/images/background_recipes.jpeg";
+
 function RecipeDetailPage() {
     const { id } = useParams();
     const navigate = useNavigate();
@@ -56,7 +58,9 @@ function RecipeDetailPage() {
     }, [id]);
 
     return (
-        <div className={styles.recipe__detail}>
+        <div className={styles.recipe__detail} 
+            style={{ backgroundImage: `url(${backgroundImage})` }}
+        >
             <button
                 type="button"
                 className={styles.detail__back}
