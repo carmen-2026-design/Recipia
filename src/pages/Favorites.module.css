@@ -2,7 +2,7 @@
     max-width: 1400px;
     min-height: calc(100vh - 70px);
     margin: 0 auto;
-    padding: 30px 25px;
+    padding: 30px 10px;
 
     background-image: url("../assets/images/background_recipes.jpeg");
     background-size: cover;
@@ -13,7 +13,7 @@
 
 .favorites__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 400px));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 280px));
     justify-content: center;
     gap: 20px;
     width: 100%;

@@ -38,7 +38,12 @@ function RecipesPage({ filters }: RecipesPageProps) {
                 setError(result.error.message);
                 setRecipes([]);
             } else {
-                setRecipes(result.data);
+                //Ordenar alfabéticamente las recetas
+                setRecipes(
+                    [...result.data].sort((a, b) =>
+                        a.name.localeCompare(b.name, "es", { sensitivity: "base" })
+                    )
+                );
             }
 
             setLoading(false);

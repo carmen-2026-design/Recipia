@@ -81,7 +81,7 @@
     align-items: center;
     gap: 6px;
     font-family: var(--font-family);
-    font-size: var(--font-size-detail);
+    font-size: var(--font-size-leyend);
     font-weight: var(--font-weight-medium);
     color: var(--color-text-secondary);
     white-space: nowrap;

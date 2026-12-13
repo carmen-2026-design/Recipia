@@ -1,7 +1,7 @@
 .detail {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 10px;
     width: 100%;
     max-width: 1100px;
     margin: 0 auto 30px;
@@ -21,7 +21,7 @@
     gap: 30px;
     align-items: start;
 
-    padding: 25px;
+    padding: 20px;
     margin-bottom: 20px;
 
     
@@ -103,6 +103,42 @@
     grid-template-columns: 1fr 1.5fr;
     gap: 40px;
     align-items: start;
+}
+
+.detail__ingredients li {
+    padding: 5px 0;
+    background: transparent;
+    line-height: 1.4;
+}
+
+.detail__ingredientMain {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.detail__ingredientQuantity {
+    text-align: right;
+    white-space: nowrap;
+    color: var(--color-text-secondary);
+}
+
+.detail__ingredientName {
+    text-align: left;
+}
+
+.detail__optional {
+    margin-left: 8px;
+    color: var(--color-secondary);
+    font-size: var(--font-size-label);
+}
+
+.detail__ingredients li p {
+    margin-top: 3px;
+    margin-left: 150px;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-detail);
 }
 
 /* Secciones */

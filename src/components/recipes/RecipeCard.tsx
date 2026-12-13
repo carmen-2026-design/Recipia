@@ -1,5 +1,5 @@
 import type { IData } from "../../services/apiService";
-import defaultImage from "../../assets/images/recipe_default.webp" // Imagen genérica provisional
+import defaultImage from "../../assets/images/recipe-default.avif" // Imagen genérica provisional
 import styles from "./RecipeCard.module.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock, faFireBurner, faSignal, faUsers } from "@fortawesome/free-solid-svg-icons";

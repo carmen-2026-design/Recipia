@@ -1,6 +1,6 @@
 .recipes_list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 400px));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 280px));
     justify-content: center;
     gap: 20px;
     width: 100%;
