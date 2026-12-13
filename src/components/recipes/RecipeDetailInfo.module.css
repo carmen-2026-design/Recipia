@@ -1,0 +1,90 @@
+.detail__info {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.detail__title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.detail__title h1 {
+    font-size: 1.8rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+}
+
+.detail__description {
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+.detail__category {
+    align-self: flex-start;
+    padding: 6px 14px;
+    color: var(--color-text-light);
+    background-color: var(--color-primary);
+    border-radius: var(--border-radius-pill);
+    font-size: var(--font-size-label);
+}
+
+/* Tiempos, dificultad y comensales */
+
+.detail__details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+}
+
+.detail__details div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: var(--font-size-detail);
+    color: var(--color-text-secondary);
+    white-space: nowrap;
+}
+
+.detail__details svg {
+    color: var(--color-secondary);
+}
+
+.detail__origin {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-detail);
+}
+
+/* Notas */
+
+.detail__notes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detail__notes h2 {
+    color: var(--color-primary);
+    font-size: 1.1rem;
+}
+
+.detail__notes p {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-detail);
+    line-height: 1.6;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 700px) {
+    .detail__title h1 {
+        font-size: 1.4rem;
+    }
+
+    .detail__details {
+        gap: 12px;
+    }
+}

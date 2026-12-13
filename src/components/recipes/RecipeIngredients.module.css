@@ -1,0 +1,65 @@
+.detail__section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+}
+
+.detail__section h2 {
+    color: var(--color-primary);
+    font-size: 1.4rem;
+}
+
+.detail__ingredients {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.detail__ingredients li {
+    padding: 3px 0;
+    background: transparent;
+    line-height: 1.4;
+}
+
+.detail__ingredientMain {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.detail__ingredientQuantity {
+    text-align: right;
+    white-space: nowrap;
+    color: var(--color-text-secondary);
+}
+
+.detail__ingredientName {
+    text-align: left;
+}
+
+.detail__optional {
+    margin-left: 8px;
+    color: var(--color-secondary);
+    font-size: var(--font-size-label);
+}
+
+.detail__ingredients li p {
+    margin-top: 3px;
+    margin-left: 150px;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-detail);
+}
+
+@media (max-width: 700px) {
+    .detail__ingredientMain {
+        grid-template-columns: 110px 1fr;
+        gap: 8px;
+    }
+
+    .detail__ingredients li p {
+        margin-left: 118px;
+    }
+}

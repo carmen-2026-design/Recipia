@@ -28,18 +28,18 @@
 .favorites__title {
     display: inline-block;
     margin: 5px 0 5px;
-    padding: 5px 25px;
+    padding: 5px 15px;
 
-    background-color: rgba(255, 252, 245, 0.95);
+    background-color: var(--color-card);
     border: 2px solid var(--color-primary);
     border-radius: var(--border-radius-lg);
 
-    box-shadow: 0 4px 12px rgba(52, 51, 45, 0.15);
+    box-shadow: 0 4px 12px var(--shadow-card);
 }
 
 .favorites__title h1 {
     color: var(--color-primary);
-    font-size: 1.8rem;
+    font-size: 1.2rem;
     font-weight: var(--font-weight-bold);
     text-align: center;
 }
