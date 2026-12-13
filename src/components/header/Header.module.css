@@ -1,7 +1,11 @@
 .header {
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
-    padding: 15px 25px;
+    z-index: 1000;
 
+    padding: 15px 25px;
     background-color: var(--color-header);
     box-shadow: var(--shadow-card);
 }

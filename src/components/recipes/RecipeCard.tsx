@@ -1,11 +1,10 @@
 import type { IData } from "../../services/apiService";
-// Imagen genérica provisional
-import defaultImage from "../../assets/images/recipe_default.webp"
+import defaultImage from "../../assets/images/recipe_default.webp" // Imagen genérica provisional
 import styles from "./RecipeCard.module.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock, faFireBurner, faSignal, faUsers } from "@fortawesome/free-solid-svg-icons";
 import FavoriteButton from "../favorites/FavoriteButton";
-// import ErrorMessage from "../messages/ErrorMessage/ErrorMessage";
+import { useNavigate } from "react-router";
 
 interface RecipeCardProps {
     recipe: IData;
@@ -25,6 +24,12 @@ function RecipeCard({ recipe }: RecipeCardProps) {
 
     const handleImageError = (event: React.SyntheticEvent<HTMLImageElement>) => {
         event.currentTarget.src = defaultImage;
+    };
+
+    const navigate = useNavigate();
+
+    const handleViewRecipe = () => {
+        navigate(`/recipe/${recipe._id}`);
     };
 
     return (
@@ -79,6 +84,16 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                 <span className={styles.recipe__category}>
                     {recipe.category?.name}
                 </span>
+            </div>
+
+            <div className="recipe__view">
+                <button
+                    type="button"
+                    className={styles.recipe__button}
+                    onClick={handleViewRecipe}
+                >
+                    Ver receta
+                </button>
             </div>
 
         </article>
