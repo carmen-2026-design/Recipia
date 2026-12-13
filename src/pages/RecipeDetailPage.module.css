@@ -20,3 +20,14 @@
 .detail__back:hover {
     background-color: var(--color-primary-hover);
 }
+
+.recipe__detail {
+    min-height: calc(100vh + 150px);
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 1px 0 150px;
+}
