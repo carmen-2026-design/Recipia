@@ -5,30 +5,12 @@ import { useNavigate } from "react-router";
 
 import defaultImage from "../../assets/images/recipe-default.avif";
 import styles from "./RecipeCard.module.css";
-
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-    faClock,
-    faFireBurner,
-    faSignal,
-    faUsers
-} from "@fortawesome/free-solid-svg-icons";
-
 import FavoriteButton from "../favorites/FavoriteButton";
+import RecipeInfo from "./RecipeInfo";
 
 interface RecipeCardProps {
     recipe: IData;
 }
-
-const getDifficultyLabel = (difficulty: string) => {
-    const difficulties: Record<string, string> = {
-        easy: "Fácil",
-        medium: "Media",
-        hard: "Difícil"
-    };
-
-    return difficulties[difficulty.toLowerCase()] || difficulty;
-};
 
 function RecipeCard({ recipe }: RecipeCardProps) {
 
@@ -118,51 +100,14 @@ function RecipeCard({ recipe }: RecipeCardProps) {
                         {recipe.name}
                     </h2>
                 </div>
-
-                {/* Descripción */}
-                <p className={styles.recipe__description}>
-                    {recipe.description}
-                </p>
-
-                {/* Detalles */}
-                <div className={styles.recipe__details}>
-
-                    <div className={styles.recipe__detail}>
-                        <FontAwesomeIcon icon={faClock} />
-                        <span>{recipe.preparationTime} min</span>
-                    </div>
-
-                    <div className={styles.recipe__detail}>
-                        <FontAwesomeIcon icon={faFireBurner} />
-                        <span>{recipe.cookingTime} min</span>
-                    </div>
-
-                    <div className={styles.recipe__detail}>
-                        <FontAwesomeIcon icon={faSignal} />
-                        <span>{getDifficultyLabel(recipe.difficulty)}</span>
-                    </div>
-
-                    <div className={styles.recipe__detail}>
-                        <FontAwesomeIcon icon={faUsers} />
-                        <span>{recipe.servings}</span>
-                    </div>
-
-                </div>
-
-                {/* Categoría */}
-                <span className={styles.recipe__category}>
-                    {recipe.category?.name}
-                </span>
-
+                
+                {/* Descripción, detalles y categoría */}
+                <RecipeInfo recipe={recipe} />
             </div>
 
             {/* Botón */}
             <div className={styles.recipe__view}>
-                <button
-                    type="button"
-                    className={styles.recipe__button}
-                    onClick={handleViewRecipe}
-                >
+                <button type="button" className={styles.recipe__button} onClick={handleViewRecipe} >
                     Ver receta
                 </button>
             </div>
