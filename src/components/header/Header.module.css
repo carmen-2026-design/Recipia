@@ -1,0 +1,81 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    padding: 15px 25px;
+    background-color: var(--color-header);
+    box-shadow: var(--shadow-card);
+}
+
+.header__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Logo */
+.header__logo {
+    font-family: var(--font-family);
+    font-size: 1.5rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-light);
+}
+
+/* Navegación */
+.header__nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.header__link {
+    padding: 8px 14px;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-label);
+    font-weight: var(--font-weight-medium);
+
+    color: rgba(255, 255, 255, 0.8);
+    border-radius: var(--border-radius-pill);
+
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Al pasar el ratón */
+.header__link:hover {
+    color: var(--color-text-light);
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Página activa */
+.header__link.active {
+    color: var(--color-text-light);
+    background-color: rgba(255, 255, 255, 0.20);
+}
+
+
+/* Diseño móvil */
+@media (max-width: 768px) {
+
+    .header {
+        padding: 12px 15px;
+    }
+
+    .header__logo {
+        font-size: 1.25rem;
+    }
+
+    .header__nav {
+        gap: 5px;
+    }
+
+    .header__link {
+        padding: 8px 10px;
+    }
+}

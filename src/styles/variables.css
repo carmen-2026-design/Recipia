@@ -1,0 +1,82 @@
+:root {
+
+    /* -------------------------------------------
+       COLORES PRINCIPALES
+    ------------------------------------------- */
+
+    --color-primary: #687C4E;
+    --color-primary-hover: #52643D;
+    --color-secondary: #C97850;
+
+
+    /* -------------------------------------------
+       COLORES DE FONDO
+    ------------------------------------------- */
+
+    --color-background: #F7F4ED;
+    --color-card: #FFFCF5;
+    --color-input: #FFFFFF;
+    --color-header: #687C4E;
+
+
+    /* -------------------------------------------
+       COLORES DE TEXTO
+    ------------------------------------------- */
+
+    --color-text: #34332D;
+    --color-text-secondary: #77736A;
+    --color-text-muted: #A9A59C;
+    --color-text-light: #FFFFFF;
+
+
+    /* -------------------------------------------
+       COLORES DE ESTADO
+    ------------------------------------------- */
+
+    --color-success: #4F875B;
+    --color-error: #C94C4C;
+    --color-warning: #D99A42;
+
+
+    /* -------------------------------------------
+       BORDES
+    ------------------------------------------- */
+
+    --color-border: #E5DFD2;
+    --color-border-focus: #687C4E;
+
+    --border-radius-sm: 8px;
+    --border-radius-md: 12px;
+    --border-radius-lg: 20px;
+    --border-radius-pill: 50px;
+
+
+    /* -------------------------------------------
+       TIPOGRAFÍA
+    ------------------------------------------- */
+
+    --font-family: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
+
+    /* Tamaños */
+    --font-size-name: 1.15rem;
+    --font-size-label: 0.85rem;
+    --font-size-description: 0.9rem;
+    --font-size-detail: 0.85rem;
+    --font-size-leyend: 0.65rem;
+
+    /* Pesos */
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+
+    /* -------------------------------------------
+       SOMBRAS Y EFECTOS
+    ------------------------------------------- */
+
+    --shadow-card: 0 3px 12px rgba(52, 51, 45, 0.08);
+    --shadow-hover: 0 6px 18px rgba(52, 51, 45, 0.14);
+    --shadow-focus: 0 0 0 3px rgba(104, 124, 78, 0.20);
+
+}

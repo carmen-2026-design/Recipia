@@ -1,0 +1,75 @@
+@import "./variables.css";
+
+/* -------------------------------------------
+|             General styles                |
+----------------------------------------------*/
+
+html{
+    box-sizing: border-box;
+}
+
+*, 
+*::after,
+*::before{
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+
+/* ///////////////////////////////////////////////////////
+////////////////////// MOBILE DESIGN ////////////////////
+////////////////////////////////////////////////////////// */
+
+body {
+    font-family: var(--font-family);  
+    font-weight: var(--font-weight-normal);         
+    color: var(--color-text);                   
+    min-height: 100vh;      /* Altura mínima de toda la pantalla */
+    padding-top: 60px;
+}
+
+/* Elementos de formulario */
+button,
+input,
+select,
+textarea {
+    font: inherit;    /* Hereda la tipografía, tamaño y grosor de letra */
+    color: inherit;   /* Hereda el color del texto */
+}
+
+button {
+    cursor: pointer;  /* Muestra la mano al pasar el ratón */
+}
+
+/* Enlaces */
+a {
+    color: inherit;   /* Hereda el color del texto del elemento padre */
+}
+
+/* Imágenes */
+img {
+    max-width: 100%;    /* Para que las imágenes no desborden del contenedor */
+    display: block;     /* Elimina el pequeño espacio inferior de las imágenes */
+}
+
+/* Listas */
+ul,
+ol {
+    list-style: none;   /* Elimina los guiones, puntos y numeraciones */
+}
+
+
+
+
+
+
+/*  /////////////////////////////////////////////////////////// 
+   //////////////   DESIGNS OF OTHER DEVICES   ///////////////
+/* ////////////////////////////////////////////////////////// */
+
+
+@media (min-width:1024px){
+
+}

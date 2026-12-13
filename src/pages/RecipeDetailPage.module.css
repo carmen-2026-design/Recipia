@@ -1,0 +1,33 @@
+.detail__back {
+    padding: 10px 18px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 60px;
+
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    border: none;
+    border-radius: var(--border-radius-sm);
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-label);
+    font-weight: var(--font-weight-semibold);
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+
+.detail__back:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.recipe__detail {
+    min-height: calc(100vh + 150px);
+    width: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 1px 0 150px;
+}

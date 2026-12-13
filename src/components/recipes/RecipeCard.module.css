@@ -1,0 +1,136 @@
+.recipe {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-md);
+    overflow: hidden;
+    height: 100%;
+    box-sizing: border-box;
+
+    background-color: var(--color-card);
+    box-shadow: var(--shadow-card);
+    backdrop-filter: blur(4px);
+
+    /* Animación */
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.recipe:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.recipe__image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.recipe__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.recipe__favorite {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 1;
+}
+
+.recipe__content {
+    padding: 12px 15px 20px;
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 0;
+}
+
+.recipe__title {
+    margin: 0 0 8px;
+    font-family: var(--font-family);
+    font-size: var(--font-size-name);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+}
+
+.recipe__description {
+    margin: 0 0 12px;
+    font-family: var(--font-family);
+    font-size: var(--font-size-description);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-text-secondary);
+
+    /* Limitar la descripción a una línea */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.recipe__details {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.recipe__detail {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-family);
+    font-size: var(--font-size-leyend);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-secondary);
+    white-space: nowrap;
+}
+
+.recipe__detail i,
+.recipe__detail svg {
+    font-size: 0.9rem;
+    color: var(--color-secondary);
+}
+
+/* Alinear visualmente las cifras */
+.recipe__detail span {
+    font-variant-numeric: tabular-nums;
+}
+
+.recipe__category {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 12px;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-label);
+    font-weight: var(--font-weight-medium);
+
+    color: var(--color-primary);
+    background-color: rgba(104, 124, 78, 0.12);
+    border: 1px solid rgba(104, 124, 78, 0.3);
+    border-radius: var(--border-radius-pill);
+}
+
+.recipe__button {
+    display: block;
+    width: 100%;
+    padding: 10px 15px;
+    
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    border: none;
+    border-radius: var(--border-radius-sm);
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-label);
+    font-weight: var(--font-weight-semibold);
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.recipe__button:hover {
+    background-color: var(--color-primary-hover);
+}
