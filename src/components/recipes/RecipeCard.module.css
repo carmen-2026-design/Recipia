@@ -85,65 +85,6 @@
     }
 }
 
-/* Descripción */
-.recipe__description {
-    margin: 0 0 12px;
-    font-family: var(--font-family);
-    font-size: var(--font-size-description);
-    font-weight: var(--font-weight-normal);
-    color: var(--color-text-secondary);
-
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-/* Detalles */
-.recipe__details {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.recipe__detail {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    font-family: var(--font-family);
-    font-size: var(--font-size-leyend);
-    font-weight: var(--font-weight-medium);
-    color: var(--color-text-secondary);
-    white-space: nowrap;
-}
-
-.recipe__detail i,
-.recipe__detail svg {
-    font-size: 0.9rem;
-    color: var(--color-secondary);
-}
-
-/* Alinear visualmente las cifras */
-.recipe__detail span {
-    font-variant-numeric: tabular-nums;
-}
-
-/* Categoría */
-.recipe__category {
-    display: inline-block;
-    margin-top: 12px;
-    padding: 5px 12px;
-
-    font-family: var(--font-family);
-    font-size: var(--font-size-label);
-    font-weight: var(--font-weight-medium);
-
-    color: var(--color-primary);
-    background-color: rgba(104, 124, 78, 0.12);
-    border: 1px solid rgba(104, 124, 78, 0.3);
-    border-radius: var(--border-radius-pill);
-}
-
 /* Botón */
 .recipe__button {
     display: block;

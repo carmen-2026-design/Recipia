@@ -61,11 +61,7 @@ function RecipeDetailPage() {
         <div className={styles.recipe__detail} 
             style={{ backgroundImage: `url(${backgroundImage})` }}
         >
-            <button
-                type="button"
-                className={styles.detail__back}
-                onClick={handleBack}
-            >
+            <button type="button" className={styles.detail__back} onClick={handleBack} >
                 ← Volver
             </button>
 
