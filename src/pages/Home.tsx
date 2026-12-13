@@ -36,7 +36,7 @@ function Home() {
     };
 
     return (
-        <main
+        <main 
             className={styles.home}
             style={{ backgroundImage: `url(${backgroundImage})` }}
         >
