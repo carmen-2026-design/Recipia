@@ -16,7 +16,11 @@ function ErrorPage() {
     return (
         <div>
             <h1>Algo ha ido mal</h1>
-            <p>{error?.message ?? 'Error desconocido'}</p>
+            <p>
+                {error instanceof Error
+                    ? error.message
+                    : "Error desconocido"}
+            </p>
         </div>
     );
 }

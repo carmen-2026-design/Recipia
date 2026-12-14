@@ -63,8 +63,8 @@ export interface IData {
 
 // Filtros
 export interface IRecipeFilters {
-    name?: string;
-    category?: string;
+    name: string;
+    category: string;
 }
 
 // Resultado de la petición de recetas
@@ -73,7 +73,10 @@ export interface IRecipesResult {
     error: Error | null;
 }
 
-async function fetchRecipes(signal: AbortSignal, filters: IRecipeFilters = {}): Promise<IRecipesResult> {
+async function fetchRecipes(
+    signal: AbortSignal, 
+    filters: IRecipeFilters = { name: "", category: "" }
+): Promise<IRecipesResult> {
     try {
         const params = new URLSearchParams();
 
