@@ -25,6 +25,12 @@
     margin-top: 25px;
 }
 
+.favorites__header {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
 .favorites__title {
     display: inline-block;
     margin: 5px 0 5px;
@@ -44,7 +50,33 @@
     text-align: center;
 }
 
+.favorites__emptyWrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    padding: 0 15px;
+}
+
+.favorites__empty {
+    margin: 0;
+    padding: 16px 24px;
+
+    background-color: var(--color-card);
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-card);
+
+    font-size: var(--font-size-label);
+    font-weight: var(--font-weight-medium);
+    text-align: center;
+}
+
 @media (max-width: 768px) {
+    .favorites {
+        background-attachment: scroll;
+    }
+    
     .favorites_gap {
         padding: 20px 15px 150px;
     }

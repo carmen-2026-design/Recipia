@@ -42,9 +42,10 @@
 
 .detail__recipeContent {
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 40px;
+    grid-template-columns: minmax(280px, 40%) 1fr;
+    gap: 30px;
     align-items: start;
+    padding: 0 20px;
 }
 
 /* Secciones */
@@ -93,5 +94,6 @@
     .detail__recipeContent {
         grid-template-columns: 1fr;
         gap: 25px;
+        padding: 0;
     }
 }
