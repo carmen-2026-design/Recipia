@@ -80,4 +80,19 @@
     .favorites_gap {
         padding: 20px 15px 150px;
     }
+
+    .favorites__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        padding: 0 15px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+    .favorites__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 10px;
+    }
 }
