@@ -1,79 +1,39 @@
-import { useParams, useNavigate } from "react-router";
-import { useEffect, useState } from "react";
-
+import { useNavigate, useLoaderData } from "react-router";
 import styles from "./RecipeDetailPage.module.css";
 import RecipeDetailCard from "../components/recipes/RecipeDetailCard";
-
-import { fetchRecipeById, type IData } from "../services/apiService";
-
+import type { IRecipeResult } from "../services/apiService";
 import backgroundImage from "../assets/images/background_recipes.jpeg";
 
 function RecipeDetailPage() {
-    const { id } = useParams();
     const navigate = useNavigate();
 
-    const [recipe, setRecipe] = useState<IData | null>(null);
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState<string | null>(null);
+    // Obtener los datos de la receta del loader
+    const result = useLoaderData() as IRecipeResult;
 
     //Volver a la página desde la que se viene
     const handleBack = () => {
         navigate(-1);
     };
 
-    useEffect(() => {
-        if (!id) {
-            setError("No se ha indicado una receta.");
-            setLoading(false);
-            return;
-        }
-
-        const recipeId = id;
-        const controller = new AbortController();
-
-        async function loadRecipe() {
-            setLoading(true);
-            setError(null);
-
-            const result = await fetchRecipeById(recipeId, controller.signal);
-
-            if (controller.signal.aborted) {
-                return;
-            }
-
-            if (result.error) {
-                setError(result.error.message);
-            } else {
-                setRecipe(result.data);
-            }
-
-            setLoading(false);
-        }
-
-        loadRecipe();
-
-        return () => {
-            controller.abort();
-        };
-
-    }, [id]);
-
     return (
         <div className={styles.recipe__detail} 
             style={{ backgroundImage: `url(${backgroundImage})` }}
         >
-            <button type="button" className={styles.detail__back} onClick={handleBack} >
+            <button 
+                type="button" 
+                className={styles.detail__back} 
+                onClick={handleBack} 
+            >
                 ← Volver
             </button>
 
-            {loading && <p>Cargando receta...</p>}
-
-            {error && <p>{error}</p>}
-
-            {!loading && recipe && (
-                <RecipeDetailCard recipe={recipe} />
+            {result.error && (
+                <p>{result.error.message}</p>
             )}
 
+            {result.data && (
+                <RecipeDetailCard recipe={result.data} />
+            )}
         </div>
     );
 }

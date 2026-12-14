@@ -1,4 +1,4 @@
-# 🍽️ Recipia
+# Recipia
 
 **Recipia** es una aplicación web de recetas desarrollada con React y TypeScript. Permite consultar un catálogo de recetas, buscar por nombre, filtrar por categoría, visualizar los detalles de cada elaboración y guardar recetas favoritas.
 
@@ -8,25 +8,90 @@ El proyecto está dividido en dos partes:
 
 * **Backend:** API personalizada desarrollada con Node.js, Express y MongoDB.
 
-## 📋 Índice
 
-* [Características](#-características)
+Proyecto desarrollado por Carmen Asensio Espinosa.
 
-* [Tecnologías utilizadas](#-tecnologías-utilizadas)
+## Puesta en marcha
 
-* [Arquitectura del proyecto](#-arquitectura-del-proyecto)
+Para ejecutar Recipia en local es necesario iniciar primero el backend y después el frontend.
 
-* [Funcionalidades](#-funcionalidades)
+### Requisitos previos
 
-* [Estructura del proyecto](#-estructura-del-proyecto)
+* Node.js.
 
-* [Puesta en marcha](#-puesta-en-marcha)
+* npm.
 
-* [Rutas de la aplicación](#-rutas-de-la-aplicación)
+* MongoDB instalado y en ejecución, o acceso a una instancia de MongoDB.
 
-* [Repositorio y autoría](#-repositorio-y-autoría)
+### 1. Backend
 
-## ✨ Características
+El código fuente de del backend de la API está alojado en GitHub en https://github.com/carmen-2026-design/proyect_backend
+
+Clonar o descargar el repositorio del backend y acceder a su carpeta:
+
+```
+cd backend
+```
+
+Instalar las dependencias:
+
+```
+npm install
+```
+
+Comprobar la configuración de conexión a MongoDB y las variables de entorno necesarias.
+
+Iniciar el servidor utilizando el script definido en el `package.json`. Por ejemplo:
+
+```
+npm run dev
+```
+
+La API estará disponible durante el desarrollo en:
+
+```
+http://localhost:3000/api
+```
+
+### 2. Frontend
+
+El código fuente del frontend de Recipia está alojado en GitHub en https://github.com/carmen-2026-design/Recipia
+
+Abrir una segunda terminal y acceder a la carpeta del frontend:
+
+```
+cd frontend
+```
+
+Instalar las dependencias:
+
+```
+npm install
+```
+
+Iniciar el servidor de desarrollo:
+
+```
+npm run dev
+```
+
+Si se utiliza la configuración habitual de Vite, la aplicación estará disponible en:
+
+```
+http://localhost:5173
+```
+
+### 3. Acceder a la aplicación
+
+Una vez iniciados ambos servidores, abrir en el navegador:
+
+```
+http://localhost:5173
+```
+
+La aplicación consultará el backend para recuperar las recetas y las categorías.
+
+## Características
 
 * Catálogo de recetas con información organizada.
 
@@ -48,7 +113,7 @@ El proyecto está dividido en dos partes:
 
 * Navegación entre páginas mediante React Router.
 
-## 🛠️ Tecnologías utilizadas
+## Tecnologías utilizadas
 
 ### Frontend
 
@@ -73,7 +138,7 @@ El proyecto está dividido en dos partes:
 | **MongoDB** | Base de datos NoSQL. | 
 | **Mongoose** | Modelado y gestión de documentos de MongoDB. | 
 
-## 🏗️ Arquitectura del proyecto
+## Arquitectura del proyecto
 
 La aplicación utiliza una arquitectura basada en componentes funcionales. Cada componente tiene una responsabilidad concreta y se organiza jerárquicamente para facilitar la reutilización y el mantenimiento.
 
@@ -192,7 +257,7 @@ flowchart TB
 | `FavoriteButton` | Permite añadir o quitar una receta de favoritos. | 
 | `ScrollToTopButton` | Permite volver al principio de la página. | 
 
-## 🍳 Funcionalidades
+## Funcionalidades
 
 ### Catálogo de recetas
 
@@ -270,7 +335,7 @@ Incluye una cabecera común con acceso a Inicio y Favoritos, además de un botó
 
 También incorpora un botón flotante para desplazarse al principio de la página.
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 La organización principal del frontend es la siguiente:
 
@@ -328,94 +393,7 @@ src/
 
 * `styles`: estilos globales y variables de diseño.
 
-## 🚀 Puesta en marcha
-
-Para ejecutar Recipia en local es necesario iniciar primero el backend y después el frontend.
-
-### Requisitos previos
-
-* Node.js.
-
-* npm.
-
-* MongoDB instalado y en ejecución, o acceso a una instancia de MongoDB.
-
-### 1. Backend
-
-Clonar o descargar el repositorio del backend y acceder a su carpeta:
-
-```
-cd backend
-
-```
-
-Instalar las dependencias:
-
-```
-npm install
-
-```
-
-Comprobar la configuración de conexión a MongoDB y las variables de entorno necesarias.
-
-Iniciar el servidor utilizando el script definido en el `package.json`. Por ejemplo:
-
-```
-npm run dev
-
-```
-
-La API estará disponible durante el desarrollo en:
-
-```
-http://localhost:3000/api
-
-```
-
-### 2. Frontend
-
-Abrir una segunda terminal y acceder a la carpeta del frontend:
-
-```
-cd frontend
-
-```
-
-Instalar las dependencias:
-
-```
-npm install
-
-```
-
-Iniciar el servidor de desarrollo:
-
-```
-npm run dev
-
-```
-
-Si se utiliza la configuración habitual de Vite, la aplicación estará disponible en:
-
-```
-http://localhost:5173
-
-```
-
-### 3. Acceder a la aplicación
-
-Una vez iniciados ambos servidores, abrir en el navegador:
-
-```
-http://localhost:5173
-
-```
-
-La aplicación consultará el backend para recuperar las recetas y las categorías.
-
-> **Nota:** Los nombres de las carpetas, scripts y puertos indicados son orientativos y deben coincidir con la configuración real de los respectivos proyectos.
-
-## 🧭 Rutas de la aplicación
+## Rutas de la aplicación
 
 | Ruta | Descripción | 
 | ----- | ----- | 
@@ -423,10 +401,23 @@ La aplicación consultará el backend para recuperar las recetas y las categorí
 | `/favorites` | Página de recetas favoritas. | 
 | `/recipe/:id` | Detalle de una receta concreta. | 
 
-## 👩‍💻 Repositorio y autoría
 
-El código fuente del proyecto Recipia está alojado en GitHub: https://github.com/carmen-2026-design/Recipia.git
+## NOTAS:
+Se combinan el useLoaderData y useEffect para las peticiones a la API:
+Componente	Cómo obtiene los datos
+Home	Recibe las recetas iniciales mediante useLoaderData.
+RecipesPage	Recibe esas recetas y utiliza useEffect para las búsquedas y filtros posteriores.
+RecipeDetailPage	Recibe la receta mediante useLoaderData.
+Favorites	Mantiene el contexto y localStorage.
 
-Proyecto desarrollado por Carmen Asensio Espinosa.
-
-*Recipia — Un espacio para descubrir, consultar y guardar recetas.*
+El funcionamiento de Recipia quedaría así:
+Acción	Qué sucede
+Entrar en Inicio	El loader solicita las recetas.
+Mostrar Inicio	useLoaderData entrega los datos a Home.
+Mostrar las tarjetas	RecipesPage utiliza los datos iniciales.
+Escribir en el buscador	useEffect espera 500 ms y consulta la API.
+Seleccionar una categoría	useEffect consulta la API con el nuevo filtro.
+Limpiar filtros	useEffect vuelve a consultar todas las recetas.
+Entrar en el detalle	El loader recupera la receta por su ID.
+Mostrar el detalle	useLoaderData entrega la receta al componente.
+Entrar en Favoritos	Se utiliza el contexto y localStorage.
