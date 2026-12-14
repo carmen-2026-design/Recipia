@@ -136,7 +136,10 @@ export interface IRecipeResult {
 }
 
 // Devuelve los datos de una receta dado su id
-async function fetchRecipeById(id: string, signal: AbortSignal ): Promise<IRecipeResult> {
+async function fetchRecipeById(
+    id: string, 
+    signal: AbortSignal 
+): Promise<IRecipeResult> {
     try {
         const result = await fetch(`${API_URL}/recipe/${id}`, { signal });
 
