@@ -24,7 +24,7 @@ function Home() {
 
         const params = new URLSearchParams();
 
-        if (newFilters.name.trim()) {
+        if (newFilters.name?.trim()) {
             params.set("name", newFilters.name.trim());
         }
 

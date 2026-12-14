@@ -28,13 +28,14 @@ function RecipeDetailPage() {
             return;
         }
 
+        const recipeId = id;
         const controller = new AbortController();
 
         async function loadRecipe() {
             setLoading(true);
             setError(null);
 
-            const result = await fetchRecipeById(id, controller.signal);
+            const result = await fetchRecipeById(recipeId, controller.signal);
 
             if (controller.signal.aborted) {
                 return;
